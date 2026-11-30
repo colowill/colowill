@@ -44,13 +44,9 @@
 
 ## 💼 Work Experiences
 
-- 💻 Former Software Engineering Intern at **[BAE Electronic Systems](https://www.baesystems.com/en-us/who-we-are/electronic-systems)**
+- 💻 Software Engineering Intern at **[BAE Electronic Systems](https://www.baesystems.com/en-us/who-we-are/electronic-systems)**
 
-- 🌐 Former Technical Intern at **[Stony Hill Advisors M & A](https://www.stonyhilladvisors.com/)**
-  
-- 🤵🏻‍♂️ Former Server at **[Chapel Hill Country Club](https://www.chapelhillcountryclub.com/)**
-  
-- 📠 Former Cashier across the companies of **[PDQ Chicken](https://www.eatpdq.com/)**, **[Hardee's](https://www.hardees.com/)**, and **[Food Lion](https://foodlion.com/)**
+- 🌐 Technical Intern at **[Stony Hill Advisors M & A](https://www.stonyhilladvisors.com/)**
 
 
 ## 🔗 Contact me
